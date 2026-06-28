@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3 text-center border-start border-success border-5">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold text-success">Welcome to Safe Spaces</h1>
+        <p class="col-md-8 fs-4 mx-auto text-muted">
+            An innovative, confidential web platform built to promote mental health awareness and emotional well-being among students and parents.
+        </p>
+        <a href="{% url 'about' %}" class="btn btn-success btn-lg">Learn More</a>
+    </div>
+</div>
+
+<div class="row text-center mt-5">
+    <div class="col-md-4">
+        <h3>Secure Environment</h3>
+        <p>Confidential spaces designed to let individuals express concerns without fear or stigma.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>Expert Counseling</h3>
+        <p>Connecting users with professional counselors for appropriate guidance and advice.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>Community & Support</h3>
+        <p>Fostering a safe digital environment dedicated to restorative emotional healing.</p>
+    </div>
+</div>
+{% endblock %}
